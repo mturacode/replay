@@ -1,0 +1,35 @@
+{
+  "name": "replay",
+  "version": "0.1.0",
+  "description": "Watch what your coding agent did, and see where two runs of the same task parted ways.",
+  "type": "module",
+  "bin": {
+    "replay": "bin/replay.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    ".claude-plugin",
+    ".codex-plugin"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "claude-code-plugin",
+    "sessions",
+    "diff",
+    "debugging"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mturacode/replay.git"
+  },
+  "license": "MIT"
+}

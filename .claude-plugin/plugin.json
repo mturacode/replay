@@ -1,0 +1,17 @@
+{
+  "name": "replay",
+  "version": "0.1.0",
+  "description": "Watch what your coding agent did, and see where two runs of the same task parted ways.",
+  "author": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "homepage": "https://github.com/mturacode/replay",
+  "repository": "https://github.com/mturacode/replay",
+  "license": "MIT",
+  "keywords": [
+    "sessions",
+    "diff",
+    "debugging"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "replay",
+  "description": "Watch what your coding agent did, and see where two runs of the same task parted ways.",
+  "owner": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "plugins": [
+    {
+      "name": "replay",
+      "source": "./",
+      "description": "Watch what your coding agent did, and see where two runs of the same task parted ways."
+    }
+  ]
+}
